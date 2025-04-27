@@ -1,8 +1,12 @@
 # Attach Custom Blocks to Glass Panes and Iron Bars
 Blocks added to the `attaches_to_pane_and_bars` block tag will visually connect to glass panes and iron bars.
 
+---
+
 # Connect Custom Blocks to Walls
 Blocks added to the `connects_to_wall` block tag will visually connect to walls.
+
+---
 
 # Skip Rendering of Glass Pane or Iron Bars Sides
 The rendering logic has been updated to skip rendering between connected blocks if both blocks are in the same pane-related tag.
@@ -39,6 +43,7 @@ This will also allow your shears to be used on **beehives**, **bogged**, **mushr
 
 **Note:**  
 For your shears to work with a dispenser, you need to register them manually.
+
 ---
 
 # Add Custom Buckets
@@ -55,6 +60,8 @@ To make your custom bucket empty, simply add your filled bucket to the `FILLED_B
 **Note:**
 - To make your custom buckets interact with cauldrons, check out the `CauldronInteraction` class.
 - To make your custom water buckets able to pick up entities, you will need to adapt their logic manually.
+
+---
 
 # Custom Powered Rail Detection
 - **Fabric and Forge only:**  
